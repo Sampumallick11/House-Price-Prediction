@@ -1,0 +1,50 @@
+# =========================
+# Python cache & bytecode
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environments
+# (your project has mlenv/)
+# =========================
+venv/
+env/
+.venv/
+mlenv/
+
+# =========================
+# Jupyter Notebook checkpoints
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Data files
+# (housing.csv inside files/ and preprocessing/)
+# =========================
+*.csv
+
+# =========================
+# Machine Learning models
+# (your HouseXprice.pkl and future models)
+# =========================
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.ckpt
+
+# =========================
+# Logs & temp files
+# =========================
+*.log
+*.tmp
+
+# =========================
+# System / Editor specific
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,1 @@
+alert("Give me 200 rs and I will tell you the price of your house");

@@ -1,0 +1,90 @@
+
+h1 {
+    font-size: 90px;   /* ekhane boro size set koro */
+    font-weight: bold; /* jodi aro mota dite chao */
+    color: rgb(232, 228, 7);   /* ichhe moto color dite paro */
+    text-align: center; /* majhe ante hole */
+}
+
+
+
+body{
+    background-color: rgb(235, 189, 136);
+    text-align: center;
+
+      background-image: url('../static/house_back3.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+    color: whitesmoke;
+    font-size: larger;
+    font: optional;
+}
+
+.page {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 8vh 16px 40px;
+  text-align: center;
+} 
+
+
+label {
+    font-size: 50px;   /* form labels er text barabe */
+    font-weight: bold; /* text ke mota korbe */
+    display: block;
+    margin-bottom: 6px;
+}
+
+input, select {
+    font-size: 38px;   /* box er text size barabe */
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/* GET PRICE button styling */
+button[type="submit"] {
+  background: linear-gradient(135deg, #e03b21, #f09413); /* orange gradient */
+  color: white;
+  font-size: 55px;
+  font-weight: bold;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover effect */
+button[type="submit"]:hover {
+  background: linear-gradient(135deg, #cf3812, #ff7b54); /* reverse gradient */
+  transform: scale(1.05); /* slightly bigger */
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.result-box {
+  margin: 20px auto;
+  padding: 15px 25px;
+  background: linear-gradient(135deg, #0d406c, #0b81dc);
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 12px;
+  width: fit-content;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.result-box .price {
+  font-size: 40px;
+  color: #f8e005;  /* golden yellow for price */
+  font-weight: 900;
+}
